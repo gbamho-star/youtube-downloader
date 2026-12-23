@@ -1,4 +1,4 @@
-"""YouTube downloader. Run `python download.py`, then paste a link."""
+"""YouTube downloader. Run `python youtube_downloader.py`, then paste a link."""
 from pathlib import Path
 
 import imageio_ffmpeg

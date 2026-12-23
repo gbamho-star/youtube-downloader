@@ -24,7 +24,7 @@ python -m pip install -r requirements.txt
 ## Use
 
 ```
-python download.py
+python youtube_downloader.py
 ```
 
 ```
